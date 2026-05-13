@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<html>
+
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<head>
+<meta charset="UTF-8"> 
+<meta name="author" content="Kent Blanco">
+<meta name="copyright" content="2024">
+<meta name="description" content=" ">
+<meta name="keywords" content=" ">
+
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+
+<meta name="viewpoert" content="width=device-width"> 
+
+<link rel="stylesheet" type="text/css" href="../mystyles.css">
+
+<title>Solar PV Energy - Gallery</title>
+
+<link rel="icon" href="../images/logo.jpg" type="image/x-icon" alt="Image of Solar PV Energy Icon" />
+
+</head>
+
+<body>
+
+<!-- Container -->
+<div class="container">
+
+   <!-- Header Section with Banner and Navbar -->
+<header>
+    <div class="container">
+        <div class="header-banner">
+            <img src="../images/banner.jpg" alt="Save Energy Banner" class="banner-image">
+        </div>
+        <div class="navbar-container">
+            <img src="../images/logo.jpg" alt="Save Energy Logo" class="navbar-logo">
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="template.html">Solar PV</a></li>
+                    <li><a href="aboutus.html">About Us</a></li>
+                    <li><a class="active" href="gallery.html">Gallery</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </div>
+</header>
+
+<h2>Solar PV Gallery</h2>
+
+<div class="above3">
+        <h3>Domestic Retro</h3>
+        <p>See photos of our domestic retrofit installations, where we install Solar PV systems on homes already built, with a lot of our customers eligible for the SEAI grant, as their homes were built before 2011. We install on all types of homes, using different mounting systems for all different roof types. See a small selection of homes below.</p>
+    </div>
+	
+<div class="slideshow-container">
+
+    <!-- Full-width images with number and caption text -->
+    <div class="mySlides fade">
+        <div class="numbertext">1 / 10</div>
+        <img src="../images/comm1.jpg" style="width:100%">
+    </div>
+
+    <div class="mySlides fade">
+        <div class="numbertext">2 / 10</div>
+        <img src="../images/comm2.jpg" style="width:100%">
+    </div>
+
+    <div class="mySlides fade">
+        <div class="numbertext">3 / 10</div>
+        <img src="../images/comm3.jpg" style="width:100%">
+    </div>
+
+    <div class="mySlides fade">
+        <div class="numbertext">4 / 10</div>
+        <img src="../images/comm4.jpg" style="width:100%">
+    </div>
+
+    <div class="mySlides fade">
+        <div class="numbertext">5 / 10</div>
+        <img src="../images/comm5.jpg" style="width:100%">
+    </div>
+
+    <div class="mySlides fade">
+        <div class="numbertext">6 / 10</div>
+        <img src="../images/comm6.jpg" style="width:100%">
+    </div>
+	
+	<div class="mySlides fade">
+        <div class="numbertext">7 / 10</div>
+        <img src="../images/comm7.jpg" style="width:100%">
+    </div>
+	
+	<div class="mySlides fade">
+        <div class="numbertext">8 / 10</div>
+        <img src="../images/comm8.jpg" style="width:100%">
+    </div>
+	
+	<div class="mySlides fade">
+        <div class="numbertext">9 / 10</div>
+        <img src="../images/comm72.jpg" style="width:100%">
+    </div>
+	
+	<div class="mySlides fade">
+        <div class="numbertext">10 / 10</div>
+        <img src="../images/comm82.jpg" style="width:100%">
+    </div>
+
+    <!-- Next and previous buttons -->
+    <a class="prev" onclick="plusSlides(-1)">&#10094;</a>
+    <a class="next" onclick="plusSlides(1)">&#10095;</a>
+
+</div>
+
+<!-- Thumbnail images -->
+<div class="row">
+    <div class="column">
+        <img class="demo cursor" src="../images/comm1.jpg" onclick="currentSlide(1)" alt="Image of Top View Solar Panels">
+    </div>
+    <div class="column">
+        <img class="demo cursor" src="../images/comm2.jpg" onclick="currentSlide(2)" alt="Image of Rooftop Solar Panels">
+    </div>
+    <div class="column">
+        <img class="demo cursor" src="../images/comm3.jpg" onclick="currentSlide(3)" alt="Image of Storage Solar Panels">
+    </div>
+    <div class="column">
+        <img class="demo cursor" src="../images/comm4.jpg" onclick="currentSlide(4)" alt="Image of Solar Panels by the Sea">
+    </div>
+    <div class="column">
+        <img class="demo cursor" src="../images/comm5.jpg" onclick="currentSlide(5)" alt="Image of Rooftop Solar Panels">
+    </div>
+    <div class="column">
+        <img class="demo cursor" src="../images/comm6.jpg" onclick="currentSlide(6)" alt="Image of a Worker Installing Solar Panels">
+    </div>
+	<div class="column">
+        <img class="demo cursor" src="../images/comm7.jpg" onclick="currentSlide(7)" alt="Image of a Birdseye view of a factory with solar panels">
+    </div>
+	<div class="column">
+        <img class="demo cursor" src="../images/comm8.jpg" onclick="currentSlide(8)" alt="Image of Building Rooftop Soalr Panels">
+    </div>
+	<div class="column">
+        <img class="demo cursor" src="../images/comm72.jpg" onclick="currentSlide(9)" alt="Close-up Image of Birdseye view Rooftop Solar Panels ">
+    </div>
+	<div class="column">
+        <img class="demo cursor" src="../images/comm82.jpg" onclick="currentSlide(10)" alt="Blurry Image of Solar Panels">
+    </div>
+</div>
+
+<div class="above3">
+        <h3>Commercial</h3>
+        <p>Having built up a reputation as Irelands Solar Experts through the domestic market, we moved into commercial installations over 8 years ago and now specialise in delivering both small and large-scale Solar PV installations with a network of established commercial partners.</p>
+    </div>
+
+<script>
+    let slideIndex = 1;
+    showSlides(slideIndex);
+
+    // Next/previous controls
+    function plusSlides(n) {
+        showSlides(slideIndex += n);
+    }
+
+    // Thumbnail image controls
+    function currentSlide(n) {
+        showSlides(slideIndex = n);
+    }
+
+    function showSlides(n) {
+        let i;
+        let slides = document.getElementsByClassName("mySlides");
+        let dots = document.getElementsByClassName("demo");
+        if (n > slides.length) {slideIndex = 1}
+        if (n < 1) {slideIndex = slides.length}
+        for (i = 0; i < slides.length; i++) {
+            slides[i].style.display = "none";
+        }
+        for (i = 0; i < dots.length; i++) {
+            dots[i].className = dots[i].className.replace(" active", "");
+        }
+        slides[slideIndex-1].style.display = "block";
+        dots[slideIndex-1].className += " active";
+    }
+</script>
+
+<footer> <!--opens footer div-->
+	<div class="footer">
+
+      <img src="../images/twitter.png" alt="Image of Twitter Logo" title="Twitter Logo" height="25px" width="25px">
+      
+      <img src="../images/email.png" alt="Image of Email Logo" title="Email Logo" height="25px" width="25px">
+      
+      <img src="../images/phone.jpg" alt="Image of Phone Logo" title="Phone Logo" height="25px" width="25px">
+      
+      <br>Solar PV Energy, Retreat Rd, Athlone, Co Westmeath, Tel: 087 312 9858
+	</div> <!--closes the footer section-->
+    
+</div>
+</body>
+</html>
